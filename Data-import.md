@@ -1,0 +1,1 @@
+[data](https://gdex.ucar.edu/dataset/camels/file/basin_timeseries_v1p2_modelOutput_daymet.zip)
