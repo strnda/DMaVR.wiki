@@ -11,7 +11,7 @@ Create sophisticated visualizations using `ggplot2` to deeply analyze hydrologic
 
 ### Task 1: Advanced Time-Series Analysis of Runoff
 
-**Why?**
+💡**Why?**
 Detailed time-series analysis captures nuanced hydrological behaviors and anomalies.
 
 **Steps:**
@@ -24,7 +24,7 @@ Detailed time-series analysis captures nuanced hydrological behaviors and anomal
 
 ### Task 2: Precipitation-Runoff Relationship and Non-linear Analysis
 
-**Why?**
+💡**Why?**
 Explore complex relationships and potential non-linear dynamics in hydrological responses.
 
 **Steps:**
@@ -39,7 +39,7 @@ Explore complex relationships and potential non-linear dynamics in hydrological 
 
 ### Task 3: Comprehensive Visualization of SWE Dynamics
 
-**Why?**
+💡**Why?**
 Detailed analysis of SWE reveals complex interactions between climate variability and runoff.
 
 **Steps:**
@@ -52,7 +52,7 @@ Detailed analysis of SWE reveals complex interactions between climate variabilit
 
 ### Task 4: Multivariate Snowmelt and Runoff Correlation Analysis
 
-**Why?**
+💡**Why?**
 Multivariate plots show nuanced relationships between snowmelt, runoff, and other contributing variables.
 
 **Steps:**
@@ -67,7 +67,7 @@ Multivariate plots show nuanced relationships between snowmelt, runoff, and othe
 
 ### Task 5: Water Balance and Surplus-Deficit Dynamics
 
-**Why?**
+💡**Why?**
 Analyzing surplus and deficit dynamics assists in water resource planning.
 
 **Steps:**
