@@ -11,10 +11,10 @@ Create sophisticated visualizations using `ggplot2` to deeply analyze hydrologic
 
 ### Task 1: Advanced Time-Series Analysis of Runoff
 
-💡**Why?**
+💡**Why?**    
 Detailed time-series analysis captures nuanced hydrological behaviors and anomalies.
 
-**Steps:**
+📌**Steps:**    
 1. Generate multi-panel time-series line plots displaying monthly observed runoff (`OBS_RUN`) across all hydrological years (`HYR`).
 2. Highlight anomalies or extreme events (top 5% runoff values) using `geom_point()` with distinctive colors and shapes.
 3. Employ interactive plot elements (with `plotly`) to explore runoff values interactively.
@@ -24,10 +24,10 @@ Detailed time-series analysis captures nuanced hydrological behaviors and anomal
 
 ### Task 2: Precipitation-Runoff Relationship and Non-linear Analysis
 
-💡**Why?**
+💡**Why?**    
 Explore complex relationships and potential non-linear dynamics in hydrological responses.
 
-**Steps:**
+📌**Steps:**    
 1. Create enhanced scatterplots with nonlinear regression lines (`loess` or `gam`) comparing monthly precipitation (`PRCP`) and runoff (`OBS_RUN`).
 2. Add custom statistical transformation layers (`stat_summary()`) to visualize central tendencies and dispersions.
 3. Facet plots by catchment (`ID`) and hydrological year (`HYR`) for detailed comparisons.
@@ -39,10 +39,10 @@ Explore complex relationships and potential non-linear dynamics in hydrological 
 
 ### Task 3: Comprehensive Visualization of SWE Dynamics
 
-💡**Why?**
+💡**Why?**    
 Detailed analysis of SWE reveals complex interactions between climate variability and runoff.
 
-**Steps:**
+📌**Steps:**    
 1. Produce advanced violin or ridge plots illustrating the distribution of monthly SWE by catchment and hydrological year.
 2. Highlight peaks with jittered points (`geom_jitter()`) to illustrate maximum SWE variability.
 3. Facet and arrange plots clearly for detailed comparative analysis.
@@ -52,10 +52,10 @@ Detailed analysis of SWE reveals complex interactions between climate variabilit
 
 ### Task 4: Multivariate Snowmelt and Runoff Correlation Analysis
 
-💡**Why?**
+💡**Why?**    
 Multivariate plots show nuanced relationships between snowmelt, runoff, and other contributing variables.
 
-**Steps:**
+📌**Steps:**    
 1. Construct scatterplots and include color-coded third variables, such as monthly temperature or PET, to reveal multivariate interactions.
 2. Apply interactive plot techniques (e.g., tooltips, zooming, filtering).
 3. Use `geom_smooth()` for linear and nonlinear fits, clearly labeled with equations and R-squared values.
@@ -67,10 +67,10 @@ Multivariate plots show nuanced relationships between snowmelt, runoff, and othe
 
 ### Task 5: Water Balance and Surplus-Deficit Dynamics
 
-💡**Why?**
+💡**Why?**    
 Analyzing surplus and deficit dynamics assists in water resource planning.
 
-**Steps:**
+📌**Steps:**    
 1. Compute and visualize monthly water balance (`WB = PRCP - PET`) through detailed bar and line combination charts.
 2. Use color gradients to represent the intensity of surplus or deficit.
 3. Facet by catchment (`ID`), hydrological year (`HYR`), and seasonal quarters (e.g., Winter, Spring).
