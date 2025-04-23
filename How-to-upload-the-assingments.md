@@ -10,7 +10,7 @@ This method is great for small files or quick updates.
 1. **Log in to GitHub**  
    Go to [https://github.com](https://github.com) and log in to your account.
 
-2. **Navigate to your repository**  
+2. **Navigate to the repository**  
    Use the search bar or go to your profile to find the repository you want to update.
 
 3. **Click `Add file` > `Upload files`**  
