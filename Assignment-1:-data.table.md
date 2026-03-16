@@ -542,5 +542,3 @@ Use the class conventions for:
 * indentation,
 * and `data.table` syntax.
 
-```
-```
